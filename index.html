@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>末日房车 · DEAD MILE</title>
+<meta name="theme-color" content="#202827"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage"></div><div id="grain"></div>
+<div id="home">
+ <div class="start">
+  <div class="brand"><i></i>DEAD MILE<b></b></div>
+  <h1>末日房车</h1>
+  <div class="tagline">一路向东，穿过尸潮，抵达海岸。</div>
+  <div class="commands">
+   <button id="continue" class="primary" hidden></button>
+   <button id="new" class="primary">开始旅途 <span data-icon="arrow"></span></button>
+   <button id="guide" class="secondary"><span data-icon="book"></span> 生存手册</button>
+  </div>
+ </div>
+ <div class="homefoot"><span data-icon="road"></span>  路线 01 <em></em> 荒漠公路 <i></i> 东岸灯塔</div>
+</div>
+<section id="game" hidden>
+ <div id="hud"></div><div id="watch"></div><div id="objective"></div>
+ <canvas id="sight"></canvas><div id="weapon" hidden></div><button id="aim" aria-label="按住瞄准" hidden>瞄准</button>
+ <div id="marks"></div><canvas id="radar" width="270" height="270"></canvas>
+ <div id="resources"></div><div id="controls"></div><div id="joy"><i></i></div>
+ <button id="action" class="primary"></button>
+ <div id="blood"></div>
+</section>
+<div id="tools"><button id="sound" aria-label="声音"></button><button id="fullscreen" aria-label="全屏" data-icon="expand"></button><button id="pause" aria-label="暂停" data-icon="pause" hidden></button></div>
+<div id="overlay" hidden><section id="sheet"></section></div>
+<div id="notice" role="status"></div>
+<div id="loading"><strong>末日房车</strong><i></i>正在装载行囊</div>
+<script src="three.min.js"></script><script src="art.js"></script><script src="game.js"></script>
+</body></html>
